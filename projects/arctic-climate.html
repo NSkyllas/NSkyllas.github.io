@@ -1,97 +1,62 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta
-    name="description"
-    content="Arctic climate and seasonal timing project by Nomikos Skyllas."
-  />
-  <title>Nomikos Skyllas | Arctic Climate</title>
-  <link rel="stylesheet" href="../assets/css/style.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arctic Climate &amp; Migratory Birds | Nomikos Skyllas</title>
+  <meta name="description" content="Examining how snowmelt, vegetation timing and rainfall extremes affect the breeding season of Arctic migratory birds.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Arctic Climate &amp; Migratory Birds | Nomikos Skyllas">
+  <meta property="og:description" content="Examining how snowmelt, vegetation timing and rainfall extremes affect the breeding season of Arctic migratory birds.">
+  <link rel="stylesheet" href="../assets/css/style.css">
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
   <header>
-    <nav aria-label="Primary">
-      <a href="../index.html">Home</a>
-      <a href="../projects.html">Projects</a>
-      <a href="../cv.html">CV</a>
-      <a href="../contact.html">Contact</a>
-    </nav>
+    <div class="wrap header-row">
+      <a class="wordmark" href="../index.html">Nomikos Skyllas</a>
+      <nav aria-label="Main navigation">
+        <a href="../index.html">Home</a>
+        <a href="../projects.html" aria-current="location">Projects</a>
+        <a href="../cv.html">CV</a>
+        <a href="../contact.html">Contact</a>
+      </nav>
+    </div>
   </header>
+  <main class="wrap " id="main">
 
-  <main>
-    <section class="page-intro">
-      <h1>Arctic climate change &amp; seasonal timing</h1>
-      <p class="lead">How warming, snow loss, and rainfall extremes are reshaping the Arctic breeding season.</p>
-    </section>
+    <div class="case-header">
+      <h1>Arctic Climate & Migratory Birds</h1>
+      <p class="lede">Examining how snowmelt, vegetation timing and rainfall extremes affect the breeding season of Arctic migratory birds.</p>
+      <p class="meta">Arctic ecology · CMIP6 · Seasonal timing</p>
+    </div>
+    <figure>
+        <img src="../assets/images/arctic-snowmelt.webp" width="1200" height="595" alt="In the doubled-CO₂ simulation, snowmelt advances from day 166 to day 140 in Canada and from day 172 to day 145 in Taimyr.">
+        <figcaption>Spring snowmelt occurs earlier in Canada and Taimyr under doubled CO₂ in the idealised EC-Earth simulations. Data from Skyllas et al. (2026). <a href="https://doi.org/10.1007/s00484-026-03348-5">Source study</a>. <a href="../assets/images/arctic-snowmelt.webp">Open full-size figure</a>.</figcaption>
+    </figure>
+    <div class="prose case-content">
 
-    <section>
-      <h2>Context</h2>
-      <p>
-        Arctic birds depend on a short snow-free season to breed and raise chicks. Small
-        shifts in timing can change whether that season is favourable or difficult.
-      </p>
-      <p>
-        The project focused on how temperature, snow cover, and rainfall affect this
-        breeding window, and how those conditions are changing across the Arctic.
-      </p>
-    </section>
+      <section>
+        <h2>Timing the breeding season</h2>
+        <p>Snowmelt opens up nesting habitat, while vegetation and food availability follow their own seasonal schedules. Migratory birds need to arrive and breed within that changing window. The timing can differ across regions and from year to year.</p>
+      </section>
+      <section>
+        <h2>Linking climate fields to seasonal windows</h2>
+        <p>The hydroclimate study used reanalysis, CMIP6 projections and idealised EC-Earth simulations. It restricted the analysis to lowland tundra and used snow cover thresholds to estimate the interval between spring melt and autumn snow return. Related research examined when vegetation reaches its nutrient peak.</p>
+      </section>
+      <section>
+        <h2>Regional differences and extremes</h2>
+        <p>Under SSP2-4.5, the study projects shifts toward rainfall in Norway, Iceland and Svalbard. Canada, East Siberia and Taimyr can lose autumn snow cover even where winter snowfall stays stable or increases. In the idealised strong-warming experiment, greater exposure to extreme rain coincides with a longer snow-free period.</p>
+        <p>Season length alone is therefore an incomplete measure of breeding conditions. The timing of heavy rain, variation between years and the overlap with food availability all matter locally.</p>
+      </section>
 
-    <section>
-      <h2>Approach</h2>
-      <p>
-        I combined ERA5 reanalysis, CMIP6 climate-model output, and long EC-Earth
-        simulations to study present and future Arctic conditions.
-      </p>
-      <p>
-        The analysis tracked snowmelt, snow return, warming, and rainfall extremes across
-        regions that are important for Arctic-breeding birds.
-      </p>
-    </section>
-
-    <section>
-      <h2>Key components</h2>
-      <ul>
-        <li><strong>Snow cover:</strong> when snow clears, breeding areas become available.</li>
-        <li><strong>Snow return:</strong> early return can shorten the useful season.</li>
-        <li><strong>Temperature:</strong> warmer conditions change the pace of seasonal development.</li>
-        <li><strong>Rainfall extremes:</strong> heavy rain can create difficult breeding conditions even in a longer season.</li>
-      </ul>
-    </section>
-
-    <section>
-      <h2>Results</h2>
-      <p>
-        The snow-free season tends to become longer because snow melts earlier and returns
-        later.
-      </p>
-      <p>
-        At the same time, rainfall extremes become more frequent and stronger. This means
-        that a longer season does not automatically mean a better season.
-      </p>
-    </section>
-
-    <section>
-      <h2>Why it matters</h2>
-      <p>
-        Birds do not respond only to average warming. They also have to cope with
-        unreliable conditions and more extreme weather during breeding.
-      </p>
-      <p>
-        This project helps identify where climate change may open opportunities and where
-        it may create new risks for Arctic-breeding species.
-      </p>
-    </section>
-
-    <section>
-      <h2>Tools</h2>
-      <p>Python, xarray, climate model data (CMIP6), ERA5 reanalysis, satellite data (NDVI).</p>
-    </section>
+    </div>
+    <details class="prose">
+      <summary>Technical details</summary>
+      <p>The hydroclimate analysis used a common 1° grid and a lowland tundra mask. The productive period ran from the date spring snow cover dropped below 50% to the date autumn snow cover rose above 30%, using a seven-day rolling mean. Extreme-rainfall comparisons used region- and month-specific thresholds from the 1×CO₂ equilibrium simulation. The 2×CO₂ run was an idealised sensitivity experiment.</p><p class="meta">Python · xarray · NumPy · pandas · Climate Data Operators · EC-Earth</p><ul class="links"><li><a href="https://doi.org/10.1007/s00484-026-03348-5">Hydroclimate study</a></li><li><a href="https://doi.org/10.1111/jbi.70168">Vegetation nutrient timing study</a></li><li><a href="https://research.rug.nl/nl/publications/climate-models-and-arctic-migratory-birds-bridging-scales-variabi/">Doctoral thesis</a></li></ul>
+    </details>
+    <ul class="links"><li><a href="../projects.html">← All projects</a></li></ul>
   </main>
-
-  <footer>
-    <p>&copy; 2026 Nomikos Skyllas</p>
-  </footer>
+  <footer><p class="wrap">Nomikos Skyllas · Utrecht, Netherlands</p></footer>
 </body>
 </html>

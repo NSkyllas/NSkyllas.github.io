@@ -1,39 +1,13 @@
-# NSkyllas.github.io
+# Nomikos Skyllas portfolio
 
-Static portfolio/CV website for GitHub Pages.
+A static GitHub Pages site. Open `index.html` to preview locally. All local links
+are relative, so the same files work from a project subdirectory on GitHub Pages.
 
-## Site structure
+The homepage and project index share summaries and figure captions. Keep them
+in sync with the corresponding case studies when editing. The two research
+figures use values from the studies cited in their captions. The Kalymnos visual
+is a schematic and contains no inventory locations or cadastral data.
 
-Root pages:
-- `index.html`
-- `projects.html`
-- `cv.html`
-- `contact.html`
-
-Project pages:
-- `projects/flyway-model.html`
-- `projects/arctic-climate.html`
-- `projects/ecological-modelling.html`
-- `projects/arctic-terns.html`
-
-## Local editing
-
-Open [index.html](/Users/nomikosskyllas/Documents/GIT/NSkyllas.github.io/index.html) in a browser, or run a small local server from this folder:
-
-```bash
-python3 -m http.server 8000
-```
-
-Then visit `http://localhost:8000`.
-
-## Publish on GitHub Pages
-
-1. Push this repository to GitHub as `NSkyllas.github.io`.
-2. In GitHub, open `Settings` -> `Pages`.
-3. Under `Build and deployment`, set `Source` to `Deploy from a branch`.
-4. Select branch `main` and folder `/ (root)`.
-5. Save and wait for GitHub Pages to publish.
-
-For a repository named `NSkyllas.github.io`, the site URL should be:
-
-`https://nskyllas.github.io/`
+Edit the CV in `cv.html`. When updating the downloadable version, print the CV
+page to PDF with browser headers and footers disabled and save it as
+`assets/documents/cv.pdf`. The stylesheet includes a print layout.

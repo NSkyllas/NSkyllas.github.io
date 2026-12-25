@@ -1,119 +1,90 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta
-    name="description"
-    content="Portfolio website for Nomikos Skyllas, climate and ecological modelling specialist."
-  />
-  <title>Nomikos Skyllas | Home</title>
-  <link rel="stylesheet" href="assets/css/style.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nomikos Skyllas | Ecology, Data &amp; Spatial Modelling</title>
+  <meta name="description" content="I work on ecological problems that require data, modelling, GIS and scientific computing. My work ranges from climate and movement ecology to spatial inventories, environmental data pipelines and decision-support tools.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Nomikos Skyllas | Ecology, Data &amp; Spatial Modelling">
+  <meta property="og:description" content="I work on ecological problems that require data, modelling, GIS and scientific computing. My work ranges from climate and movement ecology to spatial inventories, environmental data pipelines and decision-support tools.">
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
   <header>
-    <nav aria-label="Primary">
-      <a href="index.html">Home</a>
-      <a href="projects.html">Projects</a>
-      <a href="cv.html">CV</a>
-      <a href="contact.html">Contact</a>
-    </nav>
+    <div class="wrap header-row">
+      <a class="wordmark" href="index.html">Nomikos Skyllas</a>
+      <nav aria-label="Main navigation">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="cv.html">CV</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
   </header>
+  <main class="wrap " id="main">
 
-  <main>
-    <section class="home-hero">
-      <div class="hero-grid">
-        <div class="hero-copy">
-          <p class="role">Climate &amp; Ecological Modelling</p>
-          <h1>Nomikos Skyllas</h1>
-          <p class="lead">
-            I work on climate, migration, and ecological timing. My focus is on
-            building quantitative analyses that explain how environmental change
-            shapes animal systems.
-          </p>
-          <p>
-            The core of my work is simple: combine climate data, ecological
-            mechanisms, and clear modelling to answer concrete questions.
-          </p>
-        </div>
-        <aside class="hero-aside" aria-label="Visual introduction">
-          <p class="hero-note">
-            Current work centers on Arctic migration systems, seasonal timing, and
-            the climatic constraints that shape movement and breeding.
-          </p>
-        </aside>
+    <div class="intro">
+      <h1>Nomikos Skyllas</h1>
+      <p class="subtitle">Ecology, Data &amp; Spatial Modelling</p>
+      <p class="lede">I work on ecological problems that require data, modelling, GIS and scientific computing. My work ranges from climate and movement ecology to spatial inventories, environmental data pipelines and decision-support tools.</p>
+    </div>
+    <section class="section-gap" aria-labelledby="selected">
+      <div class="section-head"><h2 id="selected">Selected work</h2><a href="projects.html">All projects →</a></div>
+    <article class="project">
+      <figure>
+        <img src="assets/images/kalymnos-inventory.webp" width="1200" height="595" alt="Schematic terrain map showing a parking point and approach path to an example verified crag, with a separate unconfirmed candidate and parcel boundaries.">
+        <figcaption>Illustrative inventory workflow. The terrain, parcels and locations are schematic.</figcaption>
+      </figure>
+      <div class="project-copy">
+        <p class="meta">Kalymnos, Greece · GIS inventory · Provenance</p>
+        <h3><a href="projects/kalymnos-climbing.html">Kalymnos Climbing GIS Inventory</a></h3>
+        <p>An auditable spatial inventory of climbing areas, approach paths, parking and land parcels.</p>
       </div>
+    </article>
+    <article class="project">
+      <figure>
+        <img src="assets/images/flyway-fit.webp" width="1200" height="595" alt="Mean error and standard deviation in km. Netherlands spring 334 ± 7, Svalbard spring 508 ± 19, Netherlands autumn 529 ± 36, Svalbard autumn via America 667 ± 71, Svalbard autumn via Africa 937 ± 55." loading="lazy">
+        <figcaption>Mean root-mean-square error for the 20 closest simulations of each flyway. Whiskers show one standard deviation. Redrawn from Table 1 of Skyllas et al. (2025). <a href="https://doi.org/10.1111/geb.70016">Source study</a>.</figcaption>
+      </figure>
+      <div class="project-copy">
+        <p class="meta">Movement ecology · Least-cost paths · 2025</p>
+        <h3><a href="projects/flyway-model.html">Migratory Flyway Model</a></h3>
+        <p>Testing how wind, travel distance and feeding opportunities shape the routes migratory seabirds take.</p>
+      </div>
+    </article>
+    <article class="project">
+      <figure>
+        <img src="assets/images/arctic-snowmelt.webp" width="1200" height="595" alt="In the doubled-CO₂ simulation, snowmelt advances from day 166 to day 140 in Canada and from day 172 to day 145 in Taimyr." loading="lazy">
+        <figcaption>Spring snowmelt occurs earlier in Canada and Taimyr under doubled CO₂ in the idealised EC-Earth simulations. Data from Skyllas et al. (2026). <a href="https://doi.org/10.1007/s00484-026-03348-5">Source study</a>.</figcaption>
+      </figure>
+      <div class="project-copy">
+        <p class="meta">Arctic ecology · CMIP6 · Seasonal timing</p>
+        <h3><a href="projects/arctic-climate.html">Arctic Climate & Migratory Birds</a></h3>
+        <p>Examining how snowmelt, vegetation timing and rainfall extremes affect the breeding season of Arctic migratory birds.</p>
+      </div>
+    </article>
     </section>
-
-    <section>
-      <div class="section-heading">
-        <h2>What I do</h2>
-        <p>
-          I work across climate science, ecology, and spatial data analysis with an
-          emphasis on reproducible methods and defensible results.
-        </p>
-      </div>
-      <ul>
-        <li>Develop data-driven models linking climate and ecology.</li>
-        <li>Analyse large environmental datasets, including climate, satellite, and tracking data.</li>
-        <li>Translate ecological questions into clear quantitative frameworks.</li>
+    <section aria-labelledby="areas">
+      <div class="section-head"><h2 id="areas">Areas of work</h2></div>
+      <ul class="areas">
+        <li>Ecological modelling</li><li>GIS &amp; spatial analysis</li><li>Data pipelines</li>
+        <li>Climate &amp; environmental data</li><li>Scientific computing</li><li>Decision-support tools</li>
       </ul>
     </section>
-
-    <section>
-      <div class="section-heading">
-        <h2>Selected projects</h2>
-        <p>
-          These projects focus on migratory flyways, Arctic climate change, and the
-          timing of ecological resources.
-        </p>
-      </div>
-      <div class="project-list">
-        <article class="project project-item">
-          <p class="project-meta">Migration modelling</p>
-          <h3><a href="projects/flyway-model.html">Flyway model</a></h3>
-          <p>
-            A model that simulates seabird flyways using wind, distance, and food
-            availability, then compares the results with real tracking data.
-          </p>
-          <p><a class="project-link" href="projects/flyway-model.html">View project</a></p>
-        </article>
-
-        <article class="project project-item">
-          <p class="project-meta">Climate and seasonality</p>
-          <h3><a href="projects/arctic-climate.html">Arctic climate &amp; seasonal timing</a></h3>
-          <p>
-            Analysis of how warming, snow cover, and rainfall extremes are changing the
-            reproductive window for Arctic-breeding birds.
-          </p>
-          <p><a class="project-link" href="projects/arctic-climate.html">View project</a></p>
-        </article>
-
-        <article class="project project-item">
-          <p class="project-meta">Vegetation phenology</p>
-          <h3><a href="projects/ecological-modelling.html">Vegetation timing and nutrient peaks</a></h3>
-          <p>
-            Satellite and climate-data analysis used to estimate when Arctic vegetation
-            reaches key growth stages and how that may change in the future.
-          </p>
-          <p><a class="project-link" href="projects/ecological-modelling.html">View project</a></p>
-        </article>
-
-        <article class="project project-item">
-          <p class="project-meta">Wind and migration</p>
-          <h3><a href="projects/arctic-terns.html">Arctic tern wind strategies</a></h3>
-          <p>
-            A comparison of Dutch and Svalbard Arctic terns to understand how different
-            populations respond to wind along the Atlantic flyway.
-          </p>
-          <p><a class="project-link" href="projects/arctic-terns.html">View project</a></p>
-        </article>
-      </div>
+    <section aria-labelledby="background">
+      <div class="section-head"><h2 id="background">Professional background</h2></div>
+      <p class="prose">My work at Regelink Ecologie &amp; Landschap focuses on applied ecology. My doctoral research at the University of Groningen brought climate modelling and movement ecology together to study Arctic migratory birds. I now bring that quantitative and spatial experience to practical ecological questions.</p>
+      <ul class="links">
+        <li><a href="cv.html">View CV</a></li>
+        <li><a href="assets/documents/cv.pdf" download>Download CV as PDF</a></li>
+        <li><a href="https://github.com/NSkyllas">GitHub</a></li>
+        <li><a href="https://nl.linkedin.com/in/nomikos-skyllas">LinkedIn</a></li>
+        <li><a href="mailto:n.skyllas@rug.nl">Email</a></li>
+      </ul>
     </section>
   </main>
-
-  <footer>
-    <p>&copy; 2026 Nomikos Skyllas</p>
-  </footer>
+  <footer><p class="wrap">Nomikos Skyllas · Utrecht, Netherlands</p></footer>
 </body>
 </html>

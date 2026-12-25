@@ -1,81 +1,90 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta
-    name="description"
-    content="Project overview for Nomikos Skyllas."
-  />
-  <title>Nomikos Skyllas | Projects</title>
-  <link rel="stylesheet" href="assets/css/style.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | Nomikos Skyllas</title>
+  <meta name="description" content="Case studies in spatial inventories, seabird migration and Arctic climate ecology.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Projects | Nomikos Skyllas">
+  <meta property="og:description" content="Case studies in spatial inventories, seabird migration and Arctic climate ecology.">
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
   <header>
-    <nav aria-label="Primary">
-      <a href="index.html">Home</a>
-      <a href="projects.html">Projects</a>
-      <a href="cv.html">CV</a>
-      <a href="contact.html">Contact</a>
-    </nav>
+    <div class="wrap header-row">
+      <a class="wordmark" href="index.html">Nomikos Skyllas</a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="projects.html" aria-current="page">Projects</a>
+        <a href="cv.html">CV</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
   </header>
+  <main class="wrap " id="main">
 
-  <main>
-    <section class="page-intro">
-      <p class="eyebrow">Research portfolio</p>
-      <h1>Projects</h1>
-      <p class="lead">
-        A selection of projects on migration, Arctic climate, and ecosystem timing.
-        Each project combines ecological questions with data analysis and modelling.
-      </p>
-    </section>
-
-    <section class="project-list">
-      <article class="project project-item">
-        <p class="project-meta">Migration modelling</p>
-        <h2><a href="projects/flyway-model.html">Flyway model</a></h2>
-        <p>
-          A model that simulates seabird migration routes by balancing wind, distance,
-          and food availability. It was tested against tracking data from Arctic terns
-          to see which route choices best match real flyways.
-        </p>
-        <p><a class="project-link" href="projects/flyway-model.html">View project</a></p>
-      </article>
-
-      <article class="project project-item">
-        <p class="project-meta">Climate and seasonality</p>
-        <h2><a href="projects/arctic-climate.html">Arctic climate &amp; seasonal timing</a></h2>
-        <p>
-          Analysis of how warming, snowmelt, rainfall, and extreme weather are changing
-          the short breeding season used by Arctic birds.
-        </p>
-        <p><a class="project-link" href="projects/arctic-climate.html">View project</a></p>
-      </article>
-
-      <article class="project project-item">
-        <p class="project-meta">Vegetation phenology</p>
-        <h2><a href="projects/ecological-modelling.html">Vegetation timing and nutrient peaks</a></h2>
-        <p>
-          Work on plant growth timing in the Arctic using satellite data, climate
-          reanalysis, and CMIP6 projections to understand when food becomes available.
-        </p>
-        <p><a class="project-link" href="projects/ecological-modelling.html">View project</a></p>
-      </article>
-
-      <article class="project project-item">
-        <p class="project-meta">Wind and migration</p>
-        <h2><a href="projects/arctic-terns.html">Arctic tern wind strategies</a></h2>
-        <p>
-          Comparison of two Arctic tern populations to see how they use Atlantic wind
-          patterns and whether they drift with crosswinds or compensate for them.
-        </p>
-        <p><a class="project-link" href="projects/arctic-terns.html">View project</a></p>
-      </article>
-    </section>
+    <h1>Projects</h1>
+    <p class="lede">Case studies in spatial inventories, movement ecology and Arctic climate.</p>
+    <div class="section-gap">
+    <article class="project">
+      <figure class="video">
+        <a class="figure-link" href="projects/geese-wind.html"><img src="assets/images/geese-svalbard_autumn.webp" width="720" height="720" alt="Final frame of an animation: one Svalbard Barnacle Goose's autumn 2023 route from Svalbard to Britain over a map of wind arrows, with its air distance plotted below, 27% longer than its ground distance."></a>
+        <figcaption>Last frame of the Svalbard autumn animation. The project page has three journeys, one per population.</figcaption>
+      </figure>
+      <div class="project-copy">
+        <p class="meta">Movement ecology · GPS tracking · ERA5 · In preparation</p>
+        <h2><a href="projects/geese-wind.html">Barnacle Geese and Arctic Winds</a></h2>
+        <p>How much wind helps or hinders three Barnacle Goose populations on their migrations to and from the Arctic.</p>
+      </div>
+    </article>
+    <article class="project">
+      <figure>
+        <img src="assets/images/kalymnos-inventory.webp" width="1200" height="595" alt="Schematic terrain map showing a parking point and approach path to an example verified crag, with a separate unconfirmed candidate and parcel boundaries.">
+        <figcaption>Illustrative inventory workflow. The terrain, parcels and locations are schematic.</figcaption>
+      </figure>
+      <div class="project-copy">
+        <p class="meta">Kalymnos, Greece · GIS inventory · Provenance</p>
+        <h2><a href="projects/kalymnos-climbing.html">Kalymnos Climbing GIS Inventory</a></h2>
+        <p>An auditable spatial inventory of climbing areas, approach paths, parking and land parcels.</p>
+      </div>
+    </article>
+    <article class="project">
+      <figure>
+        <img src="assets/images/flyway-fit.webp" width="1200" height="595" alt="Mean error and standard deviation in km. Netherlands spring 334 ± 7, Svalbard spring 508 ± 19, Netherlands autumn 529 ± 36, Svalbard autumn via America 667 ± 71, Svalbard autumn via Africa 937 ± 55." loading="lazy">
+        <figcaption>Mean root-mean-square error for the 20 closest simulations of each flyway. Whiskers show one standard deviation. Redrawn from Table 1 of Skyllas et al. (2025). <a href="https://doi.org/10.1111/geb.70016">Source study</a>.</figcaption>
+      </figure>
+      <div class="project-copy">
+        <p class="meta">Movement ecology · Least-cost paths · 2025</p>
+        <h2><a href="projects/flyway-model.html">Migratory Flyway Model</a></h2>
+        <p>Testing how wind, travel distance and feeding opportunities shape the routes migratory seabirds take.</p>
+      </div>
+    </article>
+    <article class="project">
+      <figure>
+        <img src="assets/images/arctic-snowmelt.webp" width="1200" height="595" alt="In the doubled-CO₂ simulation, snowmelt advances from day 166 to day 140 in Canada and from day 172 to day 145 in Taimyr." loading="lazy">
+        <figcaption>Spring snowmelt occurs earlier in Canada and Taimyr under doubled CO₂ in the idealised EC-Earth simulations. Data from Skyllas et al. (2026). <a href="https://doi.org/10.1007/s00484-026-03348-5">Source study</a>.</figcaption>
+      </figure>
+      <div class="project-copy">
+        <p class="meta">Arctic ecology · CMIP6 · Seasonal timing</p>
+        <h2><a href="projects/arctic-climate.html">Arctic Climate & Migratory Birds</a></h2>
+        <p>Examining how snowmelt, vegetation timing and rainfall extremes affect the breeding season of Arctic migratory birds.</p>
+      </div>
+    </article>
+    <article class="project">
+      <figure>
+        <img src="assets/images/arctic-tern-wind.webp" width="1200" height="595" alt="Median drift ratio and standard deviation. Svalbard, 0.51 ± 0.18. Netherlands, 0.00 ± 0.31." loading="lazy">
+        <figcaption>A drift ratio near zero indicates that birds mostly countered crosswinds. Higher positive values indicate more drift with the wind. Points show medians and whiskers show one standard deviation. <a href="https://doi.org/10.1016/j.ecochg.2023.100076">Source study</a>.</figcaption>
+      </figure>
+      <div class="project-copy">
+        <p class="meta">Movement ecology · ERA5 · CMIP6 · 2023</p>
+        <h2><a href="projects/arctic-tern-winds.html">Arctic Terns and Atlantic Winds</a></h2>
+        <p>Tracking how two Arctic tern populations respond to Atlantic winds and what changing wind patterns could mean for their migrations.</p>
+      </div>
+    </article>
+    </div>
   </main>
-
-  <footer>
-    <p>&copy; 2026 Nomikos Skyllas</p>
-  </footer>
+  <footer><p class="wrap">Nomikos Skyllas · Utrecht, Netherlands</p></footer>
 </body>
 </html>
